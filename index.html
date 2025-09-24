@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lustosa Odontologia - Excelência em Curitiba-PR</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2E86AB; /* Azul médico */
+            --secondary-color: #25D366; /* Verde WhatsApp */
+            --light-gray: #F8F9FA;
+            --text-color: #333;
+            --heading-color: #222;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(46, 134, 171, 0.8), rgba(46, 134, 171, 0.8)), url('https://via.placeholder.com/1500x800/cccccc/ffffff?text=Sua+Foto+Aqui') no-repeat center center/cover; /* Substituir pela imagem real */
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+        }
+        .hero-section h1 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 2.8em;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        .hero-section h2 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+        .whatsapp-button {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: 700;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .whatsapp-button:hover {
+            background-color: #1DA851;
+        }
+        .trust-indicators {
+            margin-top: 30px;
+            font-size: 1.1em;
+            font-weight: 600;
+        }
+        .section-title {
+            font-family: 'Roboto', sans-serif;
+            font-size: 2em;
+            color: var(--heading-color);
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            height: 3px;
+            width: 60px;
+            background-color: var(--primary-color);
+        }
+        .social-proof-section {
+            background-color: var(--light-gray);
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .testimonial-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: left;
+            position: relative;
+        }
+        .testimonial-card p {
+            font-style: italic;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        .testimonial-card .author {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        .differentiators-section {
+            padding: 60px 20px;
+        }
+        .differentiator-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .differentiator-card {
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .differentiator-card .icon {
+            font-size: 3em;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        .differentiator-card h3 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.3em;
+            color: var(--heading-color);
+            margin-bottom: 10px;
+        }
+        .services-section {
+            background-color: var(--light-gray);
+            padding: 60px 20px;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .service-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .service-card h3 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.4em;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        .facilities-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .facility-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .facility-item {
+            background-color: var(--light-gray);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .facility-item h3 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.2em;
+            color: var(--heading-color);
+            margin-bottom: 10px;
+        }
+        .cta-section {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .cta-section h2 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .cta-section h3 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.5em;
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+        .footer a {
+            color: white;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2em;
+            }
+            .hero-section h2 {
+                font-size: 1.2em;
+            }
+            .whatsapp-button {
+                font-size: 1em;
+                padding: 12px 25px;
+            }
+            .section-title {
+                font-size: 1.8em;
+            }
+            .testimonial-grid, .differentiator-grid, .service-grid, .facility-grid {
+                grid-template-columns: 1fr;
+            }
+            .cta-section h2 {
+                font-size: 2em;
+            }
+            .cta-section h3 {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero-section">
+        <div class="container">
+            <h1>Tratamento de Canal em Sessão Única - Sem Dor e Com Tecnologia de Ponta</h1>
+            <h2>Lustosa Odontologia - Sua Clínica em Curitiba-PR com Scanner Digital e Atendimento Humanizado</h2>
+            <a href="https://wa.me/5541996554545?text=Olá%20Lustosa%20Odontologia,%20vim%20do%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20tratamento%20de%20canal%20em%20uma%20sessão." class="whatsapp-button" id="botao-whatsapp-principal">Fale Comigo Agora no WhatsApp</a>
+            <div class="trust-indicators">
+                <p>⭐⭐⭐⭐⭐ Avaliações 5 Estrelas no Google</p>
+                <p>✓ Atendimento de Segunda a Sexta, 7:30h às 17h</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção de Prova Social -->
+        <section class="social-proof-section">
+            <div class="container">
+                <h2 class="section-title">O Que Meus Pacientes Dizem Sobre o Atendimento</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <p>"Profissional muito atencioso e calmo. Fez meu canal em uma sessão só, sem dor nenhuma. Recomendo!"</p>
+                        <p class="author">- Maria S.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Tinha muito medo de dentista, mas na Lustosa Odontologia me deixaram super tranquila. O tratamento foi rápido e sem dor."</p>
+                        <p class="author">- João P.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Pontualidade impecável e tecnologia de ponta. Meu canal foi resolvido em uma única visita. Excelente!"</p>
+                        <p class="author">- Ana L.</p>
+                    </div>
+                </div>
+                <p class="trust-indicators" style="margin-top: 30px;">Mais de 50 avaliações 5 estrelas no Google</p>
+                <a href="https://wa.me/5541996554545?text=Olá%20Lustosa%20Odontologia,%20vim%20do%20Google%20e%20gostaria%20de%20agendar%20minha%20consulta." class="whatsapp-button" style="margin-top: 40px;">Quero Agendar Minha Consulta</a>
+            </div>
+        </section>
+
+        <!-- Seção de Diferenciais -->
+        <section class="differentiators-section">
+            <div class="container">
+                <h2 class="section-title">Por Que Escolher a Lustosa Odontologia?</h2>
+                <div class="differentiator-grid">
+                    <div class="differentiator-card">
+                        <div class="icon">🔬</div>
+                        <h3>Canal em Sessão Única</h3>
+                        <p>Tecnologia que resolve seu problema em apenas uma consulta, economizando seu tempo.</p>
+                    </div>
+                    <div class="differentiator-card">
+                        <div class="icon">📱</div>
+                        <h3>Scanner Digital 3D</h3>
+                        <p>Diagnóstico preciso com imagens em alta definição da sua boca para um tratamento eficaz.</p>
+                    </div>
+                    <div class="differentiator-card">
+                        <div class="icon">❤️</div>
+                        <h3>Atendimento Humanizado</h3>
+                        <p>Consultas sem pressa, com explicações detalhadas e cuidado pessoal para seu conforto.</p>
+                    </div>
+                    <div class="differentiator-card">
+                        <div class="icon">⏰</div>
+                        <h3>Pontualidade Garantida</h3>
+                        <p>Respeito ao seu tempo - suas consultas são sempre no horário marcado, sem atrasos.</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/5541996554545?text=Olá%20Lustosa%20Odontologia,%20vim%20do%20Google%20e%20gostaria%20de%20tirar%20dúvidas%20sobre%20o%20tratamento." class="whatsapp-button" style="margin-top: 40px;">Tire Suas Dúvidas Comigo</a>
+            </div>
+        </section>
+
+        <!-- Seção de Serviços -->
+        <section class="services-section">
+            <div class="container">
+                <h2 class="section-title">Serviços Especializados</h2>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <h3>Tratamento de Canal</h3>
+                        <p>Em sessão única, sem dor e com tecnologia avançada para sua recuperação rápida.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Limpeza e Check-up</h3>
+                        <p>Com scanner digital 3D para um diagnóstico preciso e prevenção eficaz de problemas.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Clareamento Dental</h3>
+                        <p>Tecnologia a laser para dentes mais brancos e um sorriso radiante em poucas sessões.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Restaurações Estéticas</h3>
+                        <p>Materiais de alta qualidade para restaurações imperceptíveis e duradouras.</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/5541996554545?text=Olá%20Lustosa%20Odontologia,%20vim%20do%20Google%20e%20gostaria%20de%20agendar%20minha%20avaliação." class="whatsapp-button" style="margin-top: 40px;">Agendar Minha Avaliação</a>
+            </div>
+        </section>
+
+        <!-- Seção de Urgência e Facilidades -->
+        <section class="facilities-section">
+            <div class="container">
+                <h2 class="section-title">Facilidades Para Você</h2>
+                <div class="facility-grid">
+                    <div class="facility-item">
+                        <h3>Pagamento Facilitado</h3>
+                        <p>Parcelamos no cartão de crédito e boleto bancário para sua comodidade.</p>
+                    </div>
+                    <div class="facility-item">
+                        <h3>Agendamento Rápido</h3>
+                        <p>Resposta imediata pelo WhatsApp para você não perder tempo.</p>
+                    </div>
+                    <div class="facility-item">
+                        <h3>Localização Privilegiada</h3>
+                        <p>Fácil acesso e estacionamento para sua visita ser tranquila.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Final - Call to Action Principal -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Não Deixe Sua Dor ou Problema Piorar!</h2>
+                <h3>Fale comigo agora e agende sua consulta para hoje ou amanhã.</h3>
+                <a href="https://wa.me/5541996554545?text=Olá%20Lustosa%20Odontologia,%20vim%20do%20Google%20e%20gostaria%20de%20agendar%20uma%20consulta." class="whatsapp-button" style="font-size: 1.5em; padding: 20px 40px;">FALAR COM A LUSTOSA ODONTOLOGIA</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Lustosa Odontologia. Todos os direitos reservados.</p>
+            <p>Horário de Atendimento: Segunda a Sexta, 7:30h às 17h</p>
+            <p>Endereço: Rua Geronimo Muraro, 102 Santa Felicidade Curitiba PR</p>
+
+        </div>
+    </footer>
+</body>
+</html>
+
